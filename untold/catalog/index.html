@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Каталог · Untold</title>
+<script>document.documentElement.classList.add('js');</script>
+<style>
+:root{--brown:#4b3427;--brown-2:#6b4c3b;--cream:#f3e9d8;--cream-2:#fbf6ee;--ink:#2a1e17;--muted:#6f5e52;--line:#e2d4bf;--ph:#ffe36e;
+--serif:"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Georgia,"Times New Roman",serif;
+--sans:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;--wrap:1120px;--ease:cubic-bezier(.23,1,.32,1)}
+*,*::before,*::after{box-sizing:border-box}
+[hidden]{display:none !important}
+html{-webkit-text-size-adjust:100%}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}@view-transition{navigation:auto}}
+body{margin:0;background:var(--cream-2);color:var(--ink);font:400 17px/1.6 var(--sans);overflow-x:hidden}
+img{max-width:100%}
+a{color:var(--brown)}
+h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.15;letter-spacing:.01em;margin:0 0 .5em}
+h1{font-size:clamp(2.4rem,9vw,4.6rem)}h2{font-size:clamp(1.8rem,5.5vw,2.6rem)}h3{font-size:1.4rem}
+p{margin:0 0 1em}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 16px}
+@media (min-width:768px){.wrap{padding:0 32px}}
+mark.ph{background:var(--ph);color:#3a2a00;padding:.05em .3em;border-radius:3px;font-style:normal;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.plaque{background:var(--ink);color:var(--cream);font-size:.85rem;text-align:center;padding:6px 16px;letter-spacing:.03em}
+.skip{position:absolute;left:-9999px}.skip:focus{left:16px;top:8px;z-index:100;background:#fff;padding:8px}
+header.site{background:var(--brown);color:var(--cream);position:sticky;top:0;z-index:20}
+.hbar{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px}
+.logo{font-family:var(--serif);font-size:1.7rem;color:var(--cream);text-decoration:none;letter-spacing:.06em}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5em;min-height:48px;padding:0 24px;border-radius:999px;border:1px solid currentColor;font:500 1rem/1.2 var(--sans);text-decoration:none;cursor:pointer;background:transparent;color:inherit;transition:background .2s var(--ease),color .2s var(--ease)}
+.btn-fill{background:var(--brown);border-color:var(--brown);color:var(--cream)}
+.btn-fill:hover{background:var(--brown-2)}
+.btn-cream{background:var(--cream);border-color:var(--cream);color:var(--brown)}
+.btn-line{color:var(--brown)}
+.btn-line:hover{background:var(--cream)}
+.menu-btn{color:var(--cream);padding:0 18px}
+nav.main ul{list-style:none;margin:0;padding:0}
+nav.main a{color:var(--cream);text-decoration:none;display:flex;align-items:center;min-height:48px}
+nav.main a[aria-current=page]{text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:1px}
+/* без JS: меню — список под названием */
+html:not(.js) .menu-btn,html:not(.js) .nav-close,html:not(.js) .scrim{display:none}
+html:not(.js) .hbar{flex-wrap:wrap;padding-top:8px;padding-bottom:8px}
+html:not(.js) nav.main{width:100%}
+html:not(.js) nav.main ul{display:flex;flex-wrap:wrap;gap:0 20px}
+/* с JS на узком экране: панель справа */
+.js nav.main{position:fixed;top:0;right:0;bottom:0;width:min(86vw,340px);background:var(--brown);padding:72px 24px 24px;transform:translateX(100%);visibility:hidden;transition:transform .2s var(--ease),visibility 0s .2s;z-index:40;overflow-y:auto}
+.js nav.main.open{transform:none;visibility:visible;transition:transform .2s var(--ease)}
+.js nav.main a{font-family:var(--serif);font-size:1.35rem;border-bottom:1px solid rgba(243,233,216,.2)}
+.nav-close{position:absolute;top:8px;right:8px;width:48px;height:48px;border:0;background:transparent;color:var(--cream);font-size:2rem;cursor:pointer}
+.scrim{position:fixed;inset:0;background:rgba(30,20,14,.55);z-index:30;opacity:0;transition:opacity .2s var(--ease)}
+.scrim.show{opacity:1}
+@media (min-width:1024px){
+ .menu-btn,.nav-close,.scrim{display:none !important}
+ .js nav.main,html:not(.js) nav.main{position:static;transform:none;visibility:visible;width:auto;padding:0;background:none;overflow:visible;transition:none}
+ html:not(.js) .hbar{flex-wrap:nowrap}html:not(.js) nav.main{width:auto}
+ nav.main ul,html:not(.js) nav.main ul{display:flex;gap:28px}
+ .js nav.main a{font-family:var(--sans);font-size:1rem;border:0}
+}
+.back{display:inline-flex;align-items:center;min-height:48px;margin-top:16px;color:var(--brown);text-decoration:none;font-weight:500}
+section{padding:56px 0}
+@media (min-width:768px){section{padding:88px 0}}
+.hero{background:var(--brown);color:var(--cream);padding:72px 0 80px}
+.hero .kicker{font-size:.95rem;letter-spacing:.14em;text-transform:uppercase;opacity:.85;margin-bottom:1.2em}
+.hero h1{max-width:12ch}
+.hero .lead{font-size:1.15rem;max-width:36ch;opacity:.92}
+.hero .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.hero-grid{display:grid;gap:40px}
+@media (min-width:900px){.hero-grid{grid-template-columns:1.1fr .9fr;align-items:center}}
+.photo{background:repeating-linear-gradient(135deg,#efe2cc 0 14px,#f6ecdc 14px 28px);border:1px dashed #c9b597;border-radius:4px;display:flex;align-items:center;justify-content:center;aspect-ratio:4/5;padding:16px;text-align:center}
+.hero .photo{aspect-ratio:1/1}
+.socials{display:flex;flex-wrap:wrap;gap:12px}
+.about-list{list-style:none;margin:0;padding:0;display:grid;gap:0}
+.about-list li{font-family:var(--serif);font-size:clamp(1.3rem,4vw,1.8rem);padding:20px 0;border-top:1px solid var(--line)}
+.about-list li:last-child{border-bottom:1px solid var(--line)}
+.cards{display:grid;gap:24px;grid-template-columns:1fr}
+@media (min-width:600px){.cards{grid-template-columns:repeat(2,1fr)}}
+@media (min-width:960px){.cards{grid-template-columns:repeat(3,1fr)}}
+.card{display:block;text-decoration:none;color:inherit}
+.card h3{margin:16px 0 4px}
+.card .price{color:var(--muted)}
+a.card:hover h3{text-decoration:underline;text-underline-offset:4px}
+.band{background:var(--cream)}
+.split{display:grid;gap:32px}
+@media (min-width:900px){.split{grid-template-columns:1fr 1fr;align-items:start}}
+.pill-list{display:flex;flex-wrap:wrap;gap:10px;list-style:none;padding:0;margin:0 0 24px}
+.pill-list li{border:1px solid var(--brown);border-radius:999px;padding:8px 16px;min-height:40px}
+.page-head{padding-top:48px;padding-bottom:8px}
+.page-head p{max-width:60ch;color:var(--muted)}
+.info{display:grid;gap:16px}
+.info dt{font-weight:600}.info dd{margin:0 0 8px}
+footer.site{background:var(--ink);color:var(--cream);padding:48px 0 32px;font-size:.95rem}
+footer.site a{color:var(--cream)}
+.fgrid{display:grid;gap:28px}
+@media (min-width:768px){.fgrid{grid-template-columns:1.2fr 1fr 1fr}}
+footer.site ul{list-style:none;margin:0;padding:0}
+footer.site li a{display:inline-flex;align-items:center;min-height:44px}
+footer.site .flogo{font-family:var(--serif);font-size:1.6rem}
+footer.site .fine{opacity:.7;margin-top:32px;font-size:.85rem}
+/* форма */
+.steps{display:flex;gap:8px;list-style:none;padding:0;margin:0 0 28px;counter-reset:s}
+.steps li{flex:1;border-top:3px solid var(--line);padding-top:8px;font-size:.9rem;color:var(--muted)}
+.steps li.on{border-color:var(--brown);color:var(--ink)}
+html:not(.js) .steps{display:none}
+fieldset{border:0;margin:0 0 32px;padding:0;min-width:0}
+legend{font-family:var(--serif);font-size:1.6rem;margin-bottom:12px;padding:0}
+.q{margin:0 0 24px}
+.q > .ql{display:block;font-weight:600;margin-bottom:10px}
+.opts{display:flex;flex-wrap:wrap;gap:10px}
+.opt{position:relative}
+.opt input{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer}
+.opt span{display:flex;align-items:center;min-height:48px;padding:0 20px;border:1px solid var(--brown);border-radius:999px;background:#fff}
+.opt input:checked + span{background:var(--brown);color:var(--cream)}
+.opt input:focus-visible + span{outline:3px solid #c08a3e;outline-offset:2px}
+label.f{display:block;font-weight:600;margin-bottom:8px}
+.hint{font-weight:400;color:var(--muted);font-size:.9rem}
+input[type=text],input[type=tel],select,textarea{width:100%;min-height:48px;padding:10px 14px;font:inherit;border:1px solid #bda98f;border-radius:8px;background:#fff;color:var(--ink)}
+textarea{min-height:110px;resize:vertical}
+.err{color:#9b2c1f;font-size:.95rem;margin-top:6px}
+.invalid{border-color:#9b2c1f !important}
+.form-nav{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
+.nojs-note{background:var(--cream);padding:16px;border-radius:8px}
+.js .nojs-only{display:none}
+html:not(.js) .js-only{display:none}
+.form-box{max-width:640px}
+/* появление */
+@media (prefers-reduced-motion:no-preference){
+ .js .reveal{opacity:0;transform:translateY(20px);transition:opacity .5s var(--ease),transform .5s var(--ease)}
+ .js .reveal.in{opacity:1;transform:none}
+}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{transition:none !important;animation:none !important;scroll-behavior:auto !important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">К содержанию</a>
+<div class="plaque">Макет для Untold — не для публикации</div>
+<header class="site"><div class="wrap hbar">
+<a class="logo" href="../">Untold</a>
+<button class="btn menu-btn" type="button" aria-expanded="false" aria-controls="nav">Меню</button>
+<div class="scrim" hidden></div>
+<nav class="main" id="nav" aria-label="Разделы">
+<button class="nav-close" type="button" aria-label="Закрыть меню">×</button>
+<ul><li><a href=".././">Главная</a></li><li><a href="../catalog/" aria-current=page>Каталог</a></li><li><a href="../dostavka/">Доставка и оплата</a></li><li><a href="../zakaz/">Выбрать украшение</a></li><li><a href="../otzyvy/">Отзывы</a></li></ul>
+</nav>
+</div></header>
+<div class="wrap"><a class="back" href="../">← Назад</a></div><main id="main">
+<div class="wrap page-head"><h1>Каталог</h1><p>Материалы: серебро, бижутерия.</p></div>
+<section style="padding-top:24px"><div class="wrap">
+<div class="cards"><div class="card reveal"><div class="photo"><mark class="ph">[фото украшения]</mark></div><h3>Кольца</h3><p class="price">Цена: <mark class="ph">[вставить]</mark></p></div><div class="card reveal"><div class="photo"><mark class="ph">[фото украшения]</mark></div><h3>Серьги</h3><p class="price">Цена: <mark class="ph">[вставить]</mark></p></div><div class="card reveal"><div class="photo"><mark class="ph">[фото украшения]</mark></div><h3>Подвески</h3><p class="price">Цена: <mark class="ph">[вставить]</mark></p></div></div>
+<p style="margin-top:32px" class="reveal"><a class="btn btn-fill" href="../zakaz/">Выбрать украшение</a></p>
+</div></section>
+</main>
+<footer class="site"><div class="wrap">
+<div class="fgrid">
+<div><div class="flogo">Untold</div>
+<p>Интернет-магазин украшений: бижутерия и серебро<br>Нижний Новгород</p>
+<p>Адрес: <mark class="ph">[вставить адрес или «только онлайн»]</mark><br>Телефон: <mark class="ph">[вставить телефон]</mark><br>Часы ответа: <mark class="ph">[вставить часы ответа в мессенджере]</mark></p></div>
+<div><p><strong>Страницы</strong></p><ul><li><a href=".././">Главная</a></li><li><a href="../catalog/">Каталог</a></li><li><a href="../dostavka/">Доставка и оплата</a></li><li><a href="../zakaz/">Выбрать украшение</a></li><li><a href="../otzyvy/">Отзывы</a></li></ul></div>
+<div><p><strong>Связь</strong></p><ul><li><a href="https://t.me/untold_ru" rel="noopener" target="_blank">Telegram</a></li><li><a href="https://instagram.com/untold.ru" rel="noopener" target="_blank">Instagram</a></li></ul></div>
+</div>
+<p class="fine">Макет для Untold — не для публикации.</p>
+</div></footer>
+<script>
+(function(){
+var btn=document.querySelector('.menu-btn'),nav=document.getElementById('nav'),scrim=document.querySelector('.scrim'),close=document.querySelector('.nav-close');
+function open(){nav.classList.add('open');scrim.hidden=false;requestAnimationFrame(function(){scrim.classList.add('show')});btn.setAttribute('aria-expanded','true');close.focus();}
+function shut(){if(!nav.classList.contains('open'))return;nav.classList.remove('open');scrim.classList.remove('show');scrim.hidden=true;btn.setAttribute('aria-expanded','false');btn.focus();}
+if(btn&&nav){btn.addEventListener('click',open);close.addEventListener('click',shut);scrim.addEventListener('click',shut);
+document.addEventListener('keydown',function(e){if(e.key==='Escape')shut();});
+nav.querySelectorAll('a').forEach(function(a){a.addEventListener('click',shut);});}
+var els=document.querySelectorAll('.reveal');
+if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target);}});},{rootMargin:'0px 0px -8% 0px'});els.forEach(function(el){io.observe(el);});}
+else{els.forEach(function(el){el.classList.add('in');});}
+document.querySelectorAll('[data-copy]').forEach(function(b){b.addEventListener('click',function(){var v=b.getAttribute('data-copy');if(navigator.clipboard){navigator.clipboard.writeText(v).then(function(){b.textContent='Телефон скопирован';});}});});
+document.querySelectorAll('a.back').forEach(function(a){a.addEventListener('click',function(e){if(history.length>1&&document.referrer&&new URL(document.referrer).origin===location.origin){e.preventDefault();history.back();}});});
+})();
+</script>
+</body></html>
