@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ремонт — заявка на мастера</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="top on-dark">
+  <div class="wrap">
+    <a class="brand" href="index.html" data-f="name"></a>
+    <nav class="nav" aria-label="Разделы">
+      <a href="index.html">Главная</a>
+      <a href="uslugi.html">Услуги</a>
+      <a href="zayavka.html" aria-current="page">Заявка</a>
+      <a class="call" data-tel data-f="phone"></a>
+    </nav>
+  </div>
+</header>
+<main>
+  <section class="page-head on-dark">
+    <div class="wrap">
+      <h1>Заявка на мастера</h1>
+      <p>Заполните пять полей. Перезвоним и договоримся о замере.</p>
+    </div>
+  </section>
+  <section class="block">
+    <div class="wrap">
+      <form class="form" data-request novalidate autocomplete="on">
+        <fieldset class="field" data-field="need">
+          <legend>Что нужно</legend>
+          <div class="chips" data-need></div>
+          <span class="err" role="alert"></span>
+        </fieldset>
+        <div class="row2">
+          <div class="field" data-field="area">
+            <label for="area">Район</label>
+            <input id="area" name="area" type="text" required>
+            <span class="err" role="alert"></span>
+          </div>
+          <div class="field" data-field="time">
+            <label for="time">Удобное время</label>
+            <select id="time" name="time" required>
+              <option value="">Выберите</option>
+              <option>Утро, 9–12</option>
+              <option>День, 12–16</option>
+              <option>Вечер, 16–20</option>
+              <option>Выходные</option>
+            </select>
+            <span class="err" role="alert"></span>
+          </div>
+        </div>
+        <div class="row2">
+          <div class="field" data-field="name">
+            <label for="name">Имя</label>
+            <input id="name" name="name" type="text" autocomplete="given-name" required>
+            <span class="err" role="alert"></span>
+          </div>
+          <div class="field" data-field="phone">
+            <label for="phone">Телефон</label>
+            <input id="phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="+7 900 000-00-00" required>
+            <span class="err" role="alert"></span>
+          </div>
+        </div>
+        <div class="field">
+          <label for="comment">Комментарий <span class="opt">— по желанию</span></label>
+          <textarea id="comment" name="comment" rows="3"></textarea>
+        </div>
+        <div><button class="btn" type="submit">Отправить заявку</button></div>
+      </form>
+    </div>
+  </section>
+</main>
+<footer class="foot on-dark">
+  <div class="wrap">
+    <span data-f="name"></span>
+    <span><span data-f="address"></span> · <span data-f="hours"></span></span>
+  </div>
+</footer>
+<script src="js/main.js"></script>
+</body>
+</html>
