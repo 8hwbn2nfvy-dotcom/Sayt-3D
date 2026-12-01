@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ремонт — главная</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="top on-dark">
+  <div class="wrap">
+    <a class="brand" href="index.html" data-f="name"></a>
+    <nav class="nav" aria-label="Разделы">
+      <a href="index.html" aria-current="page">Главная</a>
+      <a href="uslugi.html">Услуги</a>
+      <a href="zayavka.html">Заявка</a>
+      <a class="call" data-tel data-f="phone"></a>
+    </nav>
+  </div>
+</header>
+<main>
+  <section class="hero on-dark" data-entrance>
+    <div class="wrap">
+      <div>
+        <p class="kicker fade-in" data-short></p>
+        <h1 data-hero-lines><span class="reveal-line"><span>Ремонт</span></span></h1>
+        <p class="lead fade-in">Приезжаем на замер, делаем работу, сдаём результат. Без лишних слов.</p>
+        <div class="actions fade-in">
+          <a class="btn" href="zayavka.html">Вызвать мастера</a>
+          <a class="btn ghost" href="#uslugi">Услуги</a>
+        </div>
+      </div>
+      <div class="wrench-box" aria-hidden="true">
+        <svg class="wrench" data-wrench viewBox="-160 -160 320 320" width="320" height="320">
+          <defs>
+            <linearGradient id="steel" x1="0" y1="0" x2="1" y2="0">
+              <stop offset="0" stop-color="#6f7c8b"/>
+              <stop offset=".45" stop-color="#c9d0d8"/>
+              <stop offset="1" stop-color="#8A97A6"/>
+            </linearGradient>
+            <mask id="cut">
+              <rect x="-160" y="-160" width="320" height="320" fill="#000"/>
+              <rect x="-17" y="-92" width="34" height="184" rx="17" fill="#fff"/>
+              <circle cx="0" cy="-108" r="44" fill="#fff"/>
+              <circle cx="0" cy="110" r="40" fill="#fff"/>
+              <rect x="-16" y="-170" width="32" height="62" fill="#000"/>
+              <circle cx="0" cy="-108" r="16" fill="#000"/>
+              <polygon points="0,90 17.3,100 17.3,120 0,130 -17.3,120 -17.3,100" fill="#000"/>
+            </mask>
+          </defs>
+          <g mask="url(#cut)">
+            <rect x="-160" y="-160" width="320" height="320" fill="url(#steel)"/>
+          </g>
+          <rect x="-4" y="-50" width="8" height="100" rx="4" fill="#E8772E"/>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <section class="block white">
+    <div class="wrap about-grid">
+      <div>
+        <h2>Кратко о нас</h2>
+        <p class="sub" data-f="about"></p>
+        <dl class="facts">
+          <div><dt>Рейтинг</dt><dd data-rating></dd></div>
+          <div><dt>Гарантия</dt><dd data-f="guarantee"></dd></div>
+          <div><dt>Сроки</dt><dd data-f="terms"></dd></div>
+        </dl>
+      </div>
+      <div class="photo-slot">[фото работы]</div>
+    </div>
+  </section>
+
+  <section class="block" id="uslugi">
+    <div class="wrap">
+      <h2>Услуги</h2>
+      <p class="sub">Что делаем. Цены — по прайсу компании.</p>
+      <ul class="services" data-services data-limit="4"></ul>
+      <p class="more"><a href="uslugi.html">Все услуги →</a></p>
+    </div>
+  </section>
+
+  <section class="block dark on-dark">
+    <div class="wrap">
+      <h2>Как работаем</h2>
+      <p class="sub">Три шага. Каждый — с понятным результатом.</p>
+      <div class="stages" data-stages>
+        <div class="track"><div class="fill"></div></div>
+        <ol>
+          <li><span class="dot"></span><span class="name">Замер</span><span class="note">Мастер приезжает и смотрит объём работ</span></li>
+          <li><span class="dot"></span><span class="name">Работа</span><span class="note">Делаем по согласованному плану</span></li>
+          <li><span class="dot"></span><span class="name">Сдача</span><span class="note">Вы принимаете готовый результат</span></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section class="block white">
+    <div class="wrap cta-box">
+      <div>
+        <h2>Заявка на мастера</h2>
+        <p class="sub" style="margin-bottom:0">Оставьте район и удобное время — перезвоним и договоримся о замере.</p>
+      </div>
+      <a class="btn" href="zayavka.html">Оставить заявку</a>
+    </div>
+  </section>
+
+  <section class="block">
+    <div class="wrap">
+      <h2>Отзывы</h2>
+      <div class="reviews" data-reviews></div>
+    </div>
+  </section>
+
+  <section class="block white">
+    <div class="wrap">
+      <h2>Адрес и часы</h2>
+      <div class="contacts">
+        <div><h3>Адрес</h3><p data-f="address"></p></div>
+        <div><h3>Часы работы</h3><p data-f="hours"></p></div>
+        <div><h3>Телефон</h3><p><a data-tel data-f="phone"></a></p></div>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="foot on-dark">
+  <div class="wrap">
+    <span data-f="name"></span>
+    <span><span data-f="address"></span> · <span data-f="hours"></span></span>
+  </div>
+</footer>
+<script src="js/main.js"></script>
+</body>
+</html>
